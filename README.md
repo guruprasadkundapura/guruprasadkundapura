@@ -1,119 +1,25 @@
 <div align="center">
 
-<img src="profile.svg" width="100%" alt="GURU — Java Backend Developer, Agentic AI and Automation" />
-
-**Java Backend Developer · Agentic AI · Automation**
-
-[Repositories](https://github.com/guruprasadkundapura?tab=repositories) · [GitHub Activity](https://github.com/guruprasadkundapura?tab=overview)
+<picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/01-header-light.svg"><img src="profile/cards/01-header-dark.svg" width="100%" alt="Guruprasad pixel-art profile header"></picture>
 
 </div>
 
----
+<picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/02-about-light.svg"><img src="profile/cards/02-about-dark.svg" width="100%" alt="About me as a git log"></picture>
 
-## <img src="https://img.shields.io/badge/01-ABOUT-E52B45?style=flat-square" alt="01 About" />
+<picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/03-stack-light.svg"><img src="profile/cards/03-stack-dark.svg" width="100%" alt="Technology stack as animated tiles"></picture>
 
-```text
-$ whoami
-Java backend developer building reliable services and practical automation.
+<table><tr><td width="49%"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/04-stats-light.svg"><img src="profile/cards/04-stats-dark.svg" width="100%" alt="GitHub metrics"></picture></td><td width="49%"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/05-languages-light.svg"><img src="profile/cards/05-languages-dark.svg" width="100%" alt="Language distribution"></picture></td></tr></table>
 
-$ current_focus
-Spring Boot • Microservices • Agentic AI • n8n • LLM workflows
-```
+<picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/06-streak-light.svg"><img src="profile/cards/06-streak-dark.svg" width="100%" alt="Contribution calendar and streak"></picture>
 
-I work on enterprise backend systems and enjoy taking ideas from problem statement to working software. My interests span backend engineering, production reliability, retail intelligence and AI-powered automation.
+<picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/07-projects-heading-light.svg"><img src="profile/cards/07-projects-heading-dark.svg" width="100%" alt="Selected projects"></picture>
 
-### engineering log
-
-| | Focus |
-|:--|:--|
-| <img src="https://img.shields.io/badge/BUILD-E52B45?style=flat-square" alt="Build" /> | Develop reliable Java and Spring Boot services |
-| <img src="https://img.shields.io/badge/AUTOMATE-9B2945?style=flat-square" alt="Automate" /> | Turn repeatable workflows into useful automation |
-| <img src="https://img.shields.io/badge/OBSERVE-6F2638?style=flat-square" alt="Observe" /> | Troubleshoot with logs, metrics and monitoring |
-| <img src="https://img.shields.io/badge/EXPLORE-421A28?style=flat-square" alt="Explore" /> | Experiment with agentic AI and retail intelligence |
-
-## <img src="https://img.shields.io/badge/02-STACK-E52B45?style=flat-square" alt="02 Stack" />
+<table><tr><td width="49%"><a href="https://github.com/guruprasadkundapura/Retail-Sentinel-AI-"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/08-project-1-light.svg"><img src="profile/cards/08-project-1-dark.svg" width="100%" alt="Retail Sentinel AI"></picture></a></td><td width="49%"><a href="https://github.com/guruprasadkundapura/retailpulse-ai"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/08-project-2-light.svg"><img src="profile/cards/08-project-2-dark.svg" width="100%" alt="RetailPulse AI"></picture></a></td></tr><tr><td width="49%"><a href="https://github.com/guruprasadkundapura/Agentic-ai-database-fixer"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/08-project-3-light.svg"><img src="profile/cards/08-project-3-dark.svg" width="100%" alt="Agentic AI Database Fixer"></picture></a></td><td width="49%"><a href="https://github.com/guruprasadkundapura/Ai-agent-to-help-Qa-to-generate-Test-case-"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/08-project-4-light.svg"><img src="profile/cards/08-project-4-dark.svg" width="100%" alt="AI QA Test Case Generator"></picture></a></td></tr></table>
 
 <div align="center">
 
-| **Backend** | **AI & Automation** | **Data & DevOps** | **Observability** |
-|:--:|:--:|:--:|:--:|
-| <img src="https://skillicons.dev/icons?i=java,spring&theme=dark" height="44" alt="Java and Spring" /> | <img src="https://skillicons.dev/icons?i=python&theme=dark" height="44" alt="Python" /> | <img src="https://skillicons.dev/icons?i=postgres,mysql,docker,jenkins&theme=dark" height="44" alt="PostgreSQL, MySQL, Docker and Jenkins" /> | <img src="https://img.shields.io/badge/Splunk-171B27?style=for-the-badge&logo=splunk&logoColor=white" height="28" alt="Splunk" /> |
-| Java · Spring Boot · REST | Python · Agentic AI · n8n | SQL · Docker · CI/CD | Splunk · Kibana · Dynatrace |
+<a href="https://www.instagram.com/"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/09-link-instagram-light.svg"><img src="profile/cards/09-link-instagram-dark.svg" width="23%" alt="instagram link"></picture></a> <a href="https://github.com/guruprasadkundapura"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/09-link-github-light.svg"><img src="profile/cards/09-link-github-dark.svg" width="23%" alt="github link"></picture></a> <a href="https://www.linkedin.com/in/"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/09-link-linkedin-light.svg"><img src="profile/cards/09-link-linkedin-dark.svg" width="23%" alt="linkedin link"></picture></a> <a href="mailto:guruprasadkundapura2025@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/09-link-email-light.svg"><img src="profile/cards/09-link-email-dark.svg" width="23%" alt="email link"></picture></a>
 
 </div>
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=kotlin,fastapi,git,github&theme=dark" alt="Kotlin, FastAPI, Git and GitHub" />
-
-</div>
-
-## <img src="https://img.shields.io/badge/03-PROJECTS-E52B45?style=flat-square" alt="03 Projects" />
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### [Retail Sentinel AI](https://github.com/guruprasadkundapura/Retail-Sentinel-AI-)
-
-AI-assisted shelf monitoring and stockout prevention for retail operations.
-
-**Focus:** Retail AI · Inventory intelligence
-
-</td>
-<td width="50%" valign="top">
-
-### [RetailPulse AI](https://github.com/guruprasadkundapura/retailpulse-ai)
-
-Retail intelligence project exploring AI-powered store operations.
-
-**Focus:** Kotlin · Android · Gemini
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [Agentic AI Database Fixer](https://github.com/guruprasadkundapura/Agentic-ai-database-fixer)
-
-An agentic AI project focused on diagnosing database issues and assisting remediation.
-
-**Focus:** Python · AI agents · Automation
-
-</td>
-<td width="50%" valign="top">
-
-### [AI QA Test Case Generator](https://github.com/guruprasadkundapura/Ai-agent-to-help-Qa-to-generate-Test-case-)
-
-AI-assisted test case generation to support QA workflows.
-
-**Focus:** Python · QA · Generative AI
-
-</td>
-</tr>
-</table>
-
-## <img src="https://img.shields.io/badge/04-GITHUB_ACTIVITY-E52B45?style=flat-square" alt="04 GitHub Activity" />
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=guruprasadkundapura&show_icons=true&hide_border=true&theme=transparent&title_color=E52B45&text_color=C9A6AD&icon_color=E52B45&include_all_commits=true" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=guruprasadkundapura&layout=compact&hide_border=true&theme=transparent&title_color=E52B45&text_color=C9A6AD" alt="Top languages" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=guruprasadkundapura&theme=transparent&hide_border=true&ring=E52B45&fire=E52B45&currStreakLabel=E52B45" alt="GitHub contribution streak" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=guruprasadkundapura&bg_color=00000000&color=C9A6AD&line=E52B45&point=FF6B7D&area=true&hide_border=true" width="98%" alt="Contribution activity graph" />
-
-</div>
-
----
-
-<div align="center">
-
-**BUILD WITH PURPOSE · ENGINEER FOR REALITY · KEEP LEARNING**
-
-</div>
+<picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/10-footer-light.svg"><img src="profile/cards/10-footer-dark.svg" width="100%" alt="Terminal footer"></picture>
