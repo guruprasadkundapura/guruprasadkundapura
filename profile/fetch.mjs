@@ -12,6 +12,6 @@ for(const r of repos)for(const e of r.languages.edges){const p=langs.get(e.node.
 const weeks=u.contributionsCollection.contributionCalendar.weeks,days=weeks.flatMap(w=>w.contributionDays);
 let best=0,run=0,bestStart='',bestEnd='',start='';
 for(const d of days){if(d.contributionCount){if(!run)start=d.date;run++;if(run>best){best=run;bestStart=start;bestEnd=d.date;}}else run=0;}
-let current=0;for(let i=days.length-1;i>=0&&days[i].contributionCount>0;i--)current++;
+let current=0,idx=days.length-1;const today=new Date().toISOString().slice(0,10);if(days[idx]?.date===today&&days[idx].contributionCount===0)idx--;for(let i=idx;i>=0&&days[i].contributionCount>0;i--)current++;
 const data={sample:false,fetchedAt:new Date().toISOString(),stats:{commits:u.contributionsCollection.totalCommitContributions,pullRequests:u.pullRequests.totalCount,issues:u.issues.totalCount,stars:repos.reduce((s,r)=>s+r.stargazerCount,0),repos:u.repositories.totalCount,followers:u.followers.totalCount},languages:[...langs.values()].sort((a,b)=>b.size-a.size),calendar:{total:u.contributionsCollection.contributionCalendar.totalContributions,weeks},streak:{current,longest:best,longestStart:bestStart,longestEnd:bestEnd}};
 await fs.mkdir('profile/data',{recursive:true});await fs.writeFile('profile/data/github.json',JSON.stringify(data,null,2));console.log('Fetched live GitHub profile metrics.');
