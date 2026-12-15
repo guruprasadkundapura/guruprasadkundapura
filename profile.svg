@@ -11,7 +11,7 @@
 <rect width="1280" height="390" rx="24" fill="url(#grid)" opacity=".42"/>
 <g clip-path="url(#portrait)">
  <rect x="34" y="32" width="330" height="326" fill="#170a10"/>
- <image href="assets/guru-pixel-portrait.jpg" x="34" y="32" width="330" height="326" preserveAspectRatio="xMidYMid slice"/>
+ <image href="https://raw.githubusercontent.com/guruprasadkundapura/guruprasadkundapura/main/assets/guru-pixel-portrait.jpg" x="34" y="32" width="330" height="326" preserveAspectRatio="xMidYMid slice"/>
  <rect x="34" y="32" width="330" height="326" fill="url(#grid)" opacity=".22"/>
 </g>
 <rect x="34" y="32" width="330" height="326" rx="15" fill="none" stroke="#c52b49" stroke-width="2"/>
