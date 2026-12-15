@@ -1,0 +1,101 @@
+{
+  "username": "guruprasadkundapura",
+  "shortName": "GURU",
+  "name": "Guruprasad",
+  "role": "Java Backend Developer · Agentic AI & Automation",
+  "location": "Navi Mumbai, India",
+  "avatarPath": "assets/guru-pixel-portrait.jpg",
+  "about": [
+    {
+      "message": "Building practical Agentic AI and workflow automation for real business problems",
+      "date": "Now"
+    },
+    {
+      "message": "Exploring production-ready AI agents, evaluation and observability",
+      "date": "This week"
+    },
+    {
+      "message": "Built retail AI prototypes for shelf intelligence and stockout prevention",
+      "date": "Recently"
+    },
+    {
+      "message": "Growing as a Java backend engineer",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    "Java",
+    "Spring Boot",
+    "Python",
+    "Kotlin",
+    "FastAPI",
+    "PostgreSQL",
+    "MySQL",
+    "Docker",
+    "Jenkins",
+    "Git",
+    "GitHub",
+    "n8n",
+    "Gemini",
+    "OpenAI",
+    "Splunk",
+    "Kibana"
+  ],
+  "projects": [
+    {
+      "name": "Retail Sentinel AI",
+      "repo": "Retail-Sentinel-AI-",
+      "url": "https://github.com/guruprasadkundapura/Retail-Sentinel-AI-",
+      "description": "AI-assisted retail shelf monitoring and stockout prevention.",
+      "language": "Python",
+      "tags": [
+        "Retail AI",
+        "Vision",
+        "Automation"
+      ]
+    },
+    {
+      "name": "RetailPulse AI",
+      "repo": "retailpulse-ai",
+      "url": "https://github.com/guruprasadkundapura/retailpulse-ai",
+      "description": "Mobile retail intelligence for shelf monitoring, stockout prediction and pricing audits.",
+      "language": "Kotlin",
+      "tags": [
+        "Android",
+        "Gemini Vision",
+        "Retail"
+      ]
+    },
+    {
+      "name": "Agentic AI Database Fixer",
+      "repo": "Agentic-ai-database-fixer",
+      "url": "https://github.com/guruprasadkundapura/Agentic-ai-database-fixer",
+      "description": "An agentic workflow concept for database issue diagnosis and remediation.",
+      "language": "Python",
+      "tags": [
+        "Agents",
+        "Databases",
+        "AI"
+      ]
+    },
+    {
+      "name": "AI QA Test Case Generator",
+      "repo": "Ai-agent-to-help-Qa-to-generate-Test-case-",
+      "url": "https://github.com/guruprasadkundapura/Ai-agent-to-help-Qa-to-generate-Test-case-",
+      "description": "An AI-assisted approach to generating test cases for QA workflows.",
+      "language": "Python",
+      "tags": [
+        "QA",
+        "Test Design",
+        "LLM"
+      ]
+    }
+  ],
+  "links": {
+    "instagram": "https://www.instagram.com/",
+    "github": "https://github.com/guruprasadkundapura",
+    "linkedin": "https://www.linkedin.com/in/",
+    "email": "mailto:guruprasadkundapura2025@gmail.com"
+  },
+  "accent": "red"
+}
