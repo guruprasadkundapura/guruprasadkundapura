@@ -4,7 +4,7 @@
 
 **Java Backend Developer · Agentic AI · Automation**
 
-[GitHub Repositories](https://github.com/guruprasadkundapura?tab=repositories) · [GitHub Activity](https://github.com/guruprasadkundapura?tab=overview)
+[Repositories](https://github.com/guruprasadkundapura?tab=repositories) · [GitHub Activity](https://github.com/guruprasadkundapura?tab=overview)
 
 </div>
 
@@ -12,11 +12,17 @@
 
 ## <img src="https://img.shields.io/badge/01-ABOUT-E52B45?style=flat-square" alt="01 About" />
 
-<div align="center">
+```text
+$ whoami
+Java backend developer building reliable services and practical automation.
 
-*git log --oneline — engineering mindset*
+$ current_focus
+Spring Boot • Microservices • Agentic AI • n8n • LLM workflows
+```
 
-</div>
+I work on enterprise backend systems and enjoy taking ideas from problem statement to working software. My interests span backend engineering, production reliability, retail intelligence and AI-powered automation.
+
+### engineering log
 
 | | Focus |
 |:--|:--|
@@ -25,43 +31,20 @@
 | <img src="https://img.shields.io/badge/OBSERVE-6F2638?style=flat-square" alt="Observe" /> | Troubleshoot with logs, metrics and monitoring |
 | <img src="https://img.shields.io/badge/EXPLORE-421A28?style=flat-square" alt="Explore" /> | Experiment with agentic AI and retail intelligence |
 
-```text
-$ whoami
-Java backend developer focused on building reliable services,
-solving real-world problems, and exploring practical AI automation.
-
-$ current_focus
-Spring Boot • Microservices • Agentic AI • n8n • LLM workflows
-```
-
-I work on enterprise backend systems and enjoy taking ideas from problem statement to working software. My interests span backend engineering, production reliability, retail intelligence and AI-powered automation.
-
 ## <img src="https://img.shields.io/badge/02-STACK-E52B45?style=flat-square" alt="02 Stack" />
 
 <div align="center">
 
 | **Backend** | **AI & Automation** | **Data & DevOps** | **Observability** |
 |:--:|:--:|:--:|:--:|
-| <img src="https://skillicons.dev/icons?i=java,spring&theme=dark" height="42" alt="Java and Spring" /> | <img src="https://skillicons.dev/icons?i=python&theme=dark" height="42" alt="Python" /> | <img src="https://skillicons.dev/icons?i=postgres,mysql,docker,jenkins&theme=dark" height="42" alt="PostgreSQL, MySQL, Docker and Jenkins" /> | <img src="https://img.shields.io/badge/Splunk-171B27?style=for-the-badge&logo=splunk&logoColor=white" height="28" alt="Splunk" /> |
-| Java · Spring Boot | Python · Agentic AI · n8n | SQL · Docker · CI/CD | Splunk · Kibana · Dynatrace |
+| <img src="https://skillicons.dev/icons?i=java,spring&theme=dark" height="44" alt="Java and Spring" /> | <img src="https://skillicons.dev/icons?i=python&theme=dark" height="44" alt="Python" /> | <img src="https://skillicons.dev/icons?i=postgres,mysql,docker,jenkins&theme=dark" height="44" alt="PostgreSQL, MySQL, Docker and Jenkins" /> | <img src="https://img.shields.io/badge/Splunk-171B27?style=for-the-badge&logo=splunk&logoColor=white" height="28" alt="Splunk" /> |
+| Java · Spring Boot · REST | Python · Agentic AI · n8n | SQL · Docker · CI/CD | Splunk · Kibana · Dynatrace |
 
 </div>
 
 <div align="center">
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=java,spring,python,kotlin,fastapi,postgres,mysql,docker,jenkins,git,github&theme=dark" alt="Java, Spring, Python, Kotlin, FastAPI, PostgreSQL, MySQL, Docker, Jenkins, Git and GitHub" />
-
-<br/>
-
-<img src="https://img.shields.io/badge/n8n-Workflow%20Automation-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
-<img src="https://img.shields.io/badge/Splunk-Observability-171B27?style=flat-square&logo=splunk&logoColor=white" alt="Splunk" />
-<img src="https://img.shields.io/badge/Kibana-Observability-171B27?style=flat-square&logo=kibana&logoColor=white" alt="Kibana" />
-<img src="https://img.shields.io/badge/Dynatrace-Monitoring-171B27?style=flat-square&logo=dynatrace&logoColor=white" alt="Dynatrace" />
-<img src="https://img.shields.io/badge/Agentic_AI-Experiments-E52B45?style=flat-square" alt="Agentic AI" />
-
-</div>
+<img src="https://skillicons.dev/icons?i=kotlin,fastapi,git,github&theme=dark" alt="Kotlin, FastAPI, Git and GitHub" />
 
 </div>
 
@@ -114,12 +97,12 @@ AI-assisted test case generation to support QA workflows.
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=guruprasadkundapura&show_icons=true&hide_border=true&theme=transparent&title_color=E52B45&text_color=C9A6AD&icon_color=E52B45&include_all_commits=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=guruprasadkundapura&layout=compact&hide_border=true&theme=transparent&title_color=E52B45&text_color=C9A6AD" alt="Top languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=guruprasadkundapura&show_icons=true&hide_border=true&theme=transparent&title_color=E52B45&text_color=C9A6AD&icon_color=E52B45&include_all_commits=true" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=guruprasadkundapura&layout=compact&hide_border=true&theme=transparent&title_color=E52B45&text_color=C9A6AD" alt="Top languages" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=guruprasadkundapura&theme=transparent&hide_border=true&ring=E52B45&fire=E52B45&currStreakLabel=E52B45" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com?user=guruprasadkundapura&theme=transparent&hide_border=true&ring=E52B45&fire=E52B45&currStreakLabel=E52B45" alt="GitHub contribution streak" />
 
 <br/>
 
