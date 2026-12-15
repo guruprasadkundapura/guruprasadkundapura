@@ -1,68 +1,29 @@
 <div align="center">
 
-<img src="profile.svg" width="100%" alt="Guruprasad — Java Backend Developer, Agentic AI and Automation" />
+<img src="profile.svg" width="100%" alt="GURU — Java Backend Developer, Agentic AI and Automation" />
 
-[GitHub](https://github.com/guruprasadkundapura) · [Repositories](https://github.com/guruprasadkundapura?tab=repositories) · [Activity](https://github.com/guruprasadkundapura?tab=overview)
+**Java Backend Developer · Agentic AI · Automation**
+
+[GitHub Repositories](https://github.com/guruprasadkundapura?tab=repositories) · [GitHub Activity](https://github.com/guruprasadkundapura?tab=overview)
 
 </div>
 
-## About
+---
 
-I'm a **Java backend developer at Accenture**, working across enterprise retail systems, microservices, deployments and production support.
+## <img src="https://img.shields.io/badge/01-ABOUT-E52B45?style=flat-square" alt="01 About" />
 
-I enjoy building software that solves practical problems — from reliable backend services to AI-powered workflows. My current interests include **agentic AI, LLM integrations, computer vision and workflow automation**.
+```text
+$ whoami
+Java backend developer focused on building reliable services,
+solving real-world problems, and exploring practical AI automation.
 
-- **Backend:** Java, Spring Boot, REST APIs, microservices
-- **Engineering:** CI/CD, Jenkins, Docker, Git, production support
-- **Observability:** Splunk, Kibana, Dynatrace
-- **AI & automation:** Python, Gemini, OpenAI APIs, n8n
+$ current_focus
+Spring Boot • Microservices • Agentic AI • n8n • LLM workflows
+```
 
-## Selected Work
+I work on enterprise backend systems and enjoy taking ideas from problem statement to working software. My interests span backend engineering, production reliability, retail intelligence and AI-powered automation.
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🛒 Retail Sentinel AI
-
-AI-assisted retail shelf monitoring and stockout prevention.
-
-[View repository →](https://github.com/guruprasadkundapura/Retail-Sentinel-AI-)
-
-</td>
-<td width="50%" valign="top">
-
-### 📱 RetailPulse AI
-
-Mobile retail intelligence exploring shelf monitoring, stockout prediction and pricing audits.
-
-[View repository →](https://github.com/guruprasadkundapura/retailpulse-ai)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🧰 Agentic AI Database Fixer
-
-An agentic workflow concept for database issue diagnosis and remediation.
-
-[View repository →](https://github.com/guruprasadkundapura/Agentic-ai-database-fixer)
-
-</td>
-<td width="50%" valign="top">
-
-### 🧪 AI QA Test Case Generator
-
-An AI-assisted approach to generating test cases for QA workflows.
-
-[View repository →](https://github.com/guruprasadkundapura/Ai-agent-to-help-Qa-to-generate-Test-case-)
-
-</td>
-</tr>
-</table>
-
-## Technology
+## <img src="https://img.shields.io/badge/02-TECH_STACK-E52B45?style=flat-square" alt="02 Tech Stack" />
 
 <div align="center">
 
@@ -74,33 +35,76 @@ An AI-assisted approach to generating test cases for QA workflows.
 <img src="https://img.shields.io/badge/Splunk-Observability-171B27?style=flat-square&logo=splunk&logoColor=white" alt="Splunk" />
 <img src="https://img.shields.io/badge/Kibana-Observability-171B27?style=flat-square&logo=kibana&logoColor=white" alt="Kibana" />
 <img src="https://img.shields.io/badge/Dynatrace-Monitoring-171B27?style=flat-square&logo=dynatrace&logoColor=white" alt="Dynatrace" />
+<img src="https://img.shields.io/badge/Agentic_AI-Experiments-E52B45?style=flat-square" alt="Agentic AI" />
 
 </div>
 
-## GitHub Activity
+## <img src="https://img.shields.io/badge/03-PINNED_PROJECTS-E52B45?style=flat-square" alt="03 Pinned Projects" />
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [Retail Sentinel AI](https://github.com/guruprasadkundapura/Retail-Sentinel-AI-)
+
+AI-assisted shelf monitoring and stockout prevention for retail operations.
+
+**Focus:** Retail AI · Inventory intelligence
+
+</td>
+<td width="50%" valign="top">
+
+### [RetailPulse AI](https://github.com/guruprasadkundapura/retailpulse-ai)
+
+Retail intelligence project exploring AI-powered store operations.
+
+**Focus:** Kotlin · Android · Gemini
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Agentic AI Database Fixer](https://github.com/guruprasadkundapura/Agentic-ai-database-fixer)
+
+An agentic AI project focused on diagnosing database issues and assisting remediation.
+
+**Focus:** Python · AI agents · Automation
+
+</td>
+<td width="50%" valign="top">
+
+### [AI QA Test Case Generator](https://github.com/guruprasadkundapura/Ai-agent-to-help-Qa-to-generate-Test-case-)
+
+AI-assisted test case generation to support QA workflows.
+
+**Focus:** Python · QA · Generative AI
+
+</td>
+</tr>
+</table>
+
+## <img src="https://img.shields.io/badge/04-GITHUB_ACTIVITY-E52B45?style=flat-square" alt="04 GitHub Activity" />
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=guruprasadkundapura&show_icons=true&hide_border=true&theme=transparent&title_color=E14B60&text_color=9B777D&icon_color=E14B60&include_all_commits=true" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=guruprasadkundapura&layout=compact&hide_border=true&theme=transparent&title_color=E14B60&text_color=9B777D" alt="Most used languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=guruprasadkundapura&show_icons=true&hide_border=true&theme=transparent&title_color=E52B45&text_color=C9A6AD&icon_color=E52B45&include_all_commits=true" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=guruprasadkundapura&layout=compact&hide_border=true&theme=transparent&title_color=E52B45&text_color=C9A6AD" alt="Top languages" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=guruprasadkundapura&theme=transparent&hide_border=true&ring=E14B60&fire=E14B60&currStreakLabel=E14B60" alt="GitHub contribution streak" />
+<img src="https://streak-stats.demolab.com?user=guruprasadkundapura&theme=transparent&hide_border=true&ring=E52B45&fire=E52B45&currStreakLabel=E52B45" alt="GitHub streak" />
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=guruprasadkundapura&bg_color=00000000&color=C9A6AD&line=E52B45&point=FF6B7D&area=true&hide_border=true" width="98%" alt="Contribution activity graph" />
 
 </div>
-
-## Engineering Mindset
-
-- **Reliability:** Design for failure paths, timeouts, retries and graceful recovery.
-- **Observability:** Make system behaviour easier to understand through logs and metrics.
-- **Practical AI:** Build useful workflows with evaluation and human oversight.
-- **Continuous learning:** Build, document, test and improve.
 
 ---
 
 <div align="center">
 
-*Build with purpose. Engineer for reality. Keep getting better.*
+**BUILD WITH PURPOSE · ENGINEER FOR REALITY · KEEP LEARNING**
 
 </div>
