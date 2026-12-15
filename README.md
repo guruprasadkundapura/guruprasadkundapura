@@ -12,6 +12,19 @@
 
 ## <img src="https://img.shields.io/badge/01-ABOUT-E52B45?style=flat-square" alt="01 About" />
 
+<div align="center">
+
+*git log --oneline — engineering mindset*
+
+</div>
+
+| | Focus |
+|:--|:--|
+| <img src="https://img.shields.io/badge/BUILD-E52B45?style=flat-square" alt="Build" /> | Develop reliable Java and Spring Boot services |
+| <img src="https://img.shields.io/badge/AUTOMATE-9B2945?style=flat-square" alt="Automate" /> | Turn repeatable workflows into useful automation |
+| <img src="https://img.shields.io/badge/OBSERVE-6F2638?style=flat-square" alt="Observe" /> | Troubleshoot with logs, metrics and monitoring |
+| <img src="https://img.shields.io/badge/EXPLORE-421A28?style=flat-square" alt="Explore" /> | Experiment with agentic AI and retail intelligence |
+
 ```text
 $ whoami
 Java backend developer focused on building reliable services,
@@ -23,7 +36,18 @@ Spring Boot • Microservices • Agentic AI • n8n • LLM workflows
 
 I work on enterprise backend systems and enjoy taking ideas from problem statement to working software. My interests span backend engineering, production reliability, retail intelligence and AI-powered automation.
 
-## <img src="https://img.shields.io/badge/02-TECH_STACK-E52B45?style=flat-square" alt="02 Tech Stack" />
+## <img src="https://img.shields.io/badge/02-STACK-E52B45?style=flat-square" alt="02 Stack" />
+
+<div align="center">
+
+| **Backend** | **AI & Automation** | **Data & DevOps** | **Observability** |
+|:--:|:--:|:--:|:--:|
+| <img src="https://skillicons.dev/icons?i=java,spring&theme=dark" height="42" alt="Java and Spring" /> | <img src="https://skillicons.dev/icons?i=python&theme=dark" height="42" alt="Python" /> | <img src="https://skillicons.dev/icons?i=postgres,mysql,docker,jenkins&theme=dark" height="42" alt="PostgreSQL, MySQL, Docker and Jenkins" /> | <img src="https://img.shields.io/badge/Splunk-171B27?style=for-the-badge&logo=splunk&logoColor=white" height="28" alt="Splunk" /> |
+| Java · Spring Boot | Python · Agentic AI · n8n | SQL · Docker · CI/CD | Splunk · Kibana · Dynatrace |
+
+</div>
+
+<div align="center">
 
 <div align="center">
 
@@ -39,7 +63,9 @@ I work on enterprise backend systems and enjoy taking ideas from problem stateme
 
 </div>
 
-## <img src="https://img.shields.io/badge/03-PINNED_PROJECTS-E52B45?style=flat-square" alt="03 Pinned Projects" />
+</div>
+
+## <img src="https://img.shields.io/badge/03-PROJECTS-E52B45?style=flat-square" alt="03 Projects" />
 
 <table>
 <tr>
